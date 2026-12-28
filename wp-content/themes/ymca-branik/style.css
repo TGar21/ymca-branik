@@ -1,0 +1,66 @@
+/*
+Theme Name: YMCA Braník
+Description: Lehká bloková šablona pro YMCA Braník. Barvy podle manuálu loga YMCA v ČR 2022.
+Version: 0.1.0
+Requires at least: 7.0
+Requires PHP: 8.1
+Text Domain: ymca-branik
+*/
+
+/* Barvy, písmo a šířky jsou v theme.json. Tady je jen to, co theme.json neumí. */
+
+:root {
+	--modra: var(--wp--preset--color--modra);
+	--cervena: var(--wp--preset--color--cervena);
+	--linka: 2px solid var(--modra);
+}
+
+h1, h2, h3 { text-wrap: balance; }
+a { text-underline-offset: 0.15em; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 3px; }
+:focus-visible { outline: 3px solid var(--cervena); outline-offset: 3px; }
+.wp-site-blocks > * { margin-block-start: 0; }
+
+/* Hlavička a patička */
+.hlavicka { padding-block: 1rem; }
+.hlavicka .znacka { display: flex; align-items: center; gap: 1.25rem; color: var(--modra); font-weight: 750; font-size: 1.25rem; text-decoration: none; }
+.hlavicka .znacka img { width: 76px; height: auto; display: block; }
+.hlavicka .wp-block-navigation a { padding-block: 0.4rem; }
+.hlavicka .wp-block-navigation .current-menu-item a { box-shadow: inset 0 -3px var(--cervena); text-decoration: none; }
+.paticka a { color: inherit; }
+
+/* Tlačítko */
+.tlacitko { display: inline-block; margin: 1.25rem 0.75rem 0 0; padding: 0.8rem 1.3rem; background: var(--cervena); color: #fff; font-weight: 700; text-decoration: none; }
+.tlacitko:hover { background: var(--modra); }
+
+/* Úvodní fotka: text dole, kde je snímek tmavý */
+.uvodni-foto.wp-block-cover { background: #111; padding-inline: var(--wp--style--root--padding-left); }
+.uvodni-foto.wp-block-cover.has-custom-content-position.has-custom-content-position .wp-block-cover__inner-container { width: 100%; max-width: 76rem; margin-inline: auto; }
+.uvodni-foto h1 { max-width: 14ch; margin-inline: 0 !important; }
+
+/* Seznam akcí */
+.akce-seznam { list-style: none; margin: 0; padding: 0; }
+.wp-block-heading + .akce-seznam, .wp-block-heading + .akce-prazdno { margin-top: 1.25rem; }
+.akce-seznam { border-top: var(--linka); }
+.akce-radek { display: grid; grid-template-columns: 15rem 1fr auto; gap: 0.25rem 2rem; align-items: baseline; padding-block: 1.4rem; border-bottom: var(--linka); }
+.akce-radek h3, .akce-radek p { margin: 0; }
+.akce-radek h3 a { color: var(--modra); text-decoration: none; }
+.akce-radek h3 a:hover { text-decoration: underline; text-decoration-thickness: 3px; }
+.akce-termin { font-weight: 700; font-variant-numeric: tabular-nums; }
+.akce-stav { font-weight: 700; font-size: 0.95rem; }
+.akce-stav-otevreno, .akce-stav-probiha { color: var(--cervena); }
+.akce-stav-probehla, .akce-stav-zavreno, .akce-stav-plno { font-weight: 450; }
+.akce-prazdno { padding-block: 1.4rem; border-block: var(--linka); margin-bottom: 0; }
+
+.program-vek { font-weight: 700; }
+
+/* Detail akce */
+.detail-akce { border-top: 6px solid var(--modra); padding-top: 1.25rem; }
+.detail-akce dl { margin: 0.75rem 0 0; }
+.detail-akce dl div { padding-block: 0.6rem; border-bottom: 1px solid var(--modra); }
+.detail-akce dt { font-size: 0.9rem; }
+.detail-akce dd { margin: 0; font-weight: 650; overflow-wrap: anywhere; }
+
+@media (max-width: 781px) {
+	.akce-radek { grid-template-columns: 1fr; }
+}
