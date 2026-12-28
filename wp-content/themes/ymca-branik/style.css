@@ -3,7 +3,7 @@ Theme Name: YMCA Braník
 Description: Lehká bloková šablona pro YMCA Braník. Barvy podle manuálu loga YMCA v ČR 2022.
 Version: 0.1.0
 Requires at least: 7.0
-Requires PHP: 8.1
+Requires PHP: 7.4
 Text Domain: ymca-branik
 */
 
@@ -32,6 +32,8 @@ a:hover { text-decoration-thickness: 3px; }
 /* Tlačítko */
 .tlacitko { display: inline-block; margin: 1.25rem 0.75rem 0 0; padding: 0.8rem 1.3rem; background: var(--cervena); color: #fff; font-weight: 700; text-decoration: none; }
 .tlacitko:hover { background: var(--modra); }
+.odkaz-dalsi a { display: inline-block; padding: 0.45rem 0.9rem; border: 1px solid currentColor; font-size: 0.95rem; text-decoration: none; }
+.odkaz-dalsi a:hover { background: var(--modra); color: #fff; }
 
 /* Úvodní fotka: text dole, kde je snímek tmavý */
 .uvodni-foto.wp-block-cover { background: #111; padding-inline: var(--wp--style--root--padding-left); }
