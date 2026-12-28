@@ -21,7 +21,6 @@ h2{font-size:1.9rem;margin:3rem 0 1rem;padding-bottom:.5rem;border-bottom:2px so
 .alba img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;margin-bottom:.5rem;background:#e8ebee}
 .alba a{font-weight:700}
 .alba span{display:block;font-size:.95rem}
-.jinde{margin:1.5rem 0 0;padding-left:1.2rem}
 .fotky{grid-template-columns:repeat(auto-fill,minmax(min(100%,21rem),1fr));align-items:start;margin-top:2rem}
 figure{margin:0}
 .fotky img{width:100%;height:auto;display:block;background:#e8ebee}
