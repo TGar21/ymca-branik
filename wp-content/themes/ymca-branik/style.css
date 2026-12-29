@@ -23,8 +23,9 @@ a:hover { text-decoration-thickness: 3px; }
 
 /* Hlavička a patička */
 .hlavicka { padding-block: 1rem; }
-.hlavicka .znacka { display: flex; align-items: center; gap: 1.25rem; color: var(--modra); font-weight: 750; font-size: 1.25rem; text-decoration: none; }
-.hlavicka .znacka img { width: 76px; height: auto; display: block; }
+.hlavicka .znacka { gap: 1.25rem; min-height: 65px; font-weight: 750; font-size: 1.25rem; }
+.hlavicka .znacka a { color: var(--modra); text-decoration: none; }
+.hlavicka .znacka img { display: block; }
 .hlavicka .wp-block-navigation a { padding-block: 0.4rem; }
 .hlavicka .wp-block-navigation .current-menu-item a { box-shadow: inset 0 -3px var(--cervena); text-decoration: none; }
 .paticka a { color: inherit; }
@@ -56,6 +57,21 @@ a:hover { text-decoration-thickness: 3px; }
 .akce-prazdno { padding-block: 1.4rem; border-block: var(--linka); margin-bottom: 0; }
 
 .program-vek { font-weight: 700; }
+
+/* Stránka Fotky */
+h2:has(+ .alba) { margin-top: 2.5rem; }
+.alba { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr)); gap: 1.5rem; list-style: none; margin: 1.25rem 0 0; padding: 1.25rem 0 0; border-top: var(--linka); }
+.alba img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; margin-bottom: 0.5rem; background: #e8ebee; }
+.alba a { font-weight: 700; }
+.alba span { display: block; font-size: 0.95rem; }
+.alba span a { font-weight: 450; }
+
+/* Stránka alba */
+.obsah-alba > p, .obsah-alba > ul { max-width: 44rem; margin-inline: 0 !important; }
+.gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr)); gap: 1.5rem; align-items: start; margin-top: 2rem; }
+.gallery figure { margin: 0; }
+.gallery img { display: block; width: 100%; height: auto; background: #e8ebee; }
+.gallery figcaption { margin-top: 0.35rem; font-size: 0.95rem; }
 
 /* Detail akce */
 .detail-akce { border-top: 6px solid var(--modra); padding-top: 1.25rem; }
